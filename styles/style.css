@@ -1,0 +1,36 @@
+      @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Playfair+Display:ital,wght@1,400;1,700&display=swap');
+        :root {
+            --cor-fundo: #1D2D2C; 
+            --cor-primaria: #6B9E83; 
+            --cor-secundaria: #A88F3A; 
+            --cor-texto: #C0D1C7;
+        }
+        .fonte-sans { font-family: 'Inter', sans-serif; }
+        .fonte-italica { font-family: 'Playfair Display', serif; font-style: italic; }
+        body { background-color: var(--cor-fundo); color: var(--cor-texto); min-height: 100vh; }
+
+        img {
+            width: 100%;
+            max-width: 300px;
+            height: auto;
+            border-radius: 4%; 
+            border: 5px solid var(--cor-secundaria); 
+            object-fit: cover;
+        }
+        .botao-link-externo {
+            height: 3rem; 
+            padding-left: 2rem; 
+            padding-right: 2rem;
+            background-color: var(--cor-primaria); 
+            transition: all 0.2s;
+            box-shadow: 0 4px var(--cor-secundaria);
+        }
+        .botao-link-externo:hover {
+            background-color: #85b095;
+            box-shadow: 0 2px var(--cor-secundaria);
+            transform: translateY(2px);
+        }
+        .text-primario { color: var(--cor-primaria); }
+        .text-secundario { color: var(--cor-secundaria); }
+        .hidden { display: none !important; } 
+
